@@ -5,7 +5,7 @@
     </td>
     <td>
       <h1>DBayesCM</h1>
-      <h3>Dang, T., Lysenko, A., & Tsunoda, T. (2026). Briefings in Bioinformatics, 09 December 2026. doi: https://doi.org/10.1093/bib/bbag674</h3>
+      <h3>Dang, T., Lysenko, A., & Tsunoda, T. (2026). Briefings in Bioinformatics, 09 December 2026. https://doi.org/10.1093/bib/bbag674</h3>
     </td>
   </tr>
 </table>
